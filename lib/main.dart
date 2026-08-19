@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ui_pages/page1.dart';
+import 'package:ui_pages/page2.dart';
 
 void main() {
   runApp(const MyApp());
@@ -31,7 +31,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: Page1screen(),
+      home: Page2screen(),
     );
   }
 }
