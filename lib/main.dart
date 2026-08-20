@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ui_pages/page2.dart';
+import 'package:ui_pages/screens/page2.dart';
 
 void main() {
   runApp(const MyApp());
